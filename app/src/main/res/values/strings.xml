@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USB 偵錯開關</string>
+    <string name="tile_label">USB 偵錯</string>
+    <string name="state_on">已開啟</string>
+    <string name="state_off">已關閉</string>
+    <string name="permission_granted">權限已授予，方塊可以使用</string>
+    <string name="permission_missing">尚未授權，方塊還不能切換</string>
+    <string name="adb_status_on">USB 偵錯目前：開啟</string>
+    <string name="adb_status_off">USB 偵錯目前：關閉</string>
+    <string name="setup_intro">Android 不允許一般 app 更改這項設定。請把手機接上電腦，執行一次下面的指令。授權後重開機也不用再做。</string>
+    <string name="copy_command">複製指令</string>
+    <string name="tile_intro">授權後，把方塊加進通知列下拉的快速設定面板：</string>
+    <string name="add_tile">加入快速設定方塊</string>
+    <string name="toast_copied">已複製</string>
+    <string name="toast_write_failed">無法更改 USB 偵錯，請開啟 app 確認授權</string>
+</resources>
