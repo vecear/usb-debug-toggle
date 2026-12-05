@@ -47,7 +47,7 @@
 
 `build.ps1` 做三件事：找 `%USERPROFILE%\.jdks` 下的 JDK 17、把 `ANDROID_HOME` 指到 `%LOCALAPPDATA%\Android\Sdk`、把 Gradle 專案快取導到本機。已經設好 `JAVA_HOME` 或 `ANDROID_HOME` 的話會沿用你的設定。
 
-建置輸出不在專案資料夾裡，而是在 `%LOCALAPPDATA%\usb-debug-toggle-build\`。這個專案放在 Google Drive 串流碟，Gradle 的檔案鎖在那上面會卡住，所以輸出與快取都留在本機。專案路徑含中文，`gradle.properties` 因此開了 `android.overridePathCheck=true`。
+建置輸出放在 `%LOCALAPPDATA%\usb-debug-toggle-build\`，專案資料夾裡看不到 `build`。這個專案放在 Google Drive 串流碟，Gradle 的檔案鎖在那上面會卡住，所以輸出與快取都留在本機。專案路徑含中文，`gradle.properties` 因此開了 `android.overridePathCheck=true`。
 
 ## 測試
 
